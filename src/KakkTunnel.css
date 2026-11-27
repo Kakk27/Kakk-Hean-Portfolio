@@ -22,6 +22,10 @@ strong,
   height: 100dvh;
   width: 100%;
   background-color: #000000;
+  background-image: url('/images/grid-bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
   color: white;
   perspective: 800px;
   overflow: hidden;
@@ -45,42 +49,9 @@ strong,
   align-items: center;
 }
 
-/* --- GRID PLANES --- */
-.grid-plane {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  background: linear-gradient(rgba(255, 255, 255, 0.219) 2px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.219) 2px, transparent 1px);
-  background-size: 100px 100px;
-  opacity: 0.4;
-  pointer-events: none;
-  backface-visibility: visible;
-}
-
-.floor {
-  width: 300vw;
-  height: 3000px;
-  transform: translate(-50%, -50%) translateY(40vh) rotateX(90deg);
-}
-
-.ceiling {
-  width: 300vw;
-  height: 3000px;
-  transform: translate(-50%, -50%) translateY(-40vh) rotateX(90deg);
-}
-
-.left {
-  width: 3000px;
-  height: 300vh;
-  transform: translate(-50%, -50%) translateX(-60vw) rotateY(90deg);
-}
-
-.right {
-  width: 3000px;
-  height: 300vh;
-  transform: translate(-50%, -50%) translateX(60vw) rotateY(90deg);
-}
+/* --- GRID PLANES (hidden — using static grid-bg.jpg instead) --- */
+.grid-plane { display: none; }
+.floor, .ceiling, .left, .right { display: none; }
 
 /* --- BRANDING --- */
 .branding-layer {
